@@ -268,6 +268,9 @@ SSIG does not compete with solvers.
 
 **CC BY 4.0 — Public Research Release**
 
+No Warranty.
+Provided "as is", without warranty of any kind, express or implied.
+
 Attribution:  
 Shunyaya Structural Iteration Geometry (SSIG)
 
